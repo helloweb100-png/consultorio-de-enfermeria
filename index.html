@@ -36,6 +36,8 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
   "description": "Servicio de enfermería privado que brinda atención especializada con personal profesional. Cuidamos lo que más amas.",
   "telephone": "+527224264666",
   "image": "assets/logo.png",
+  "hasMap": "https://maps.app.goo.gl/vmNpkbBKF2KBiAeZ7",
+  "sameAs": ["https://www.facebook.com/share/1ChM2zSK1o/"],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Guadalupe Cachi, Ixtlahuaca",
@@ -43,7 +45,8 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
     "addressCountry": "MX"
   },
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:00", "closes": "19:00" }
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "19:00" }
   ]
 }
 </script>
@@ -52,7 +55,7 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "¿Necesito cita?", "acceptedAnswer": { "@type": "Answer", "text": "De lunes a viernes atendemos con previa cita. Sábados y domingos atendemos de 10:00 a 19:00 h." } },
+    { "@type": "Question", "name": "¿Necesito cita?", "acceptedAnswer": { "@type": "Answer", "text": "De lunes a viernes atendemos con previa cita. Los sábados atendemos de 8:00 a 20:00 h y los domingos de 10:00 a 19:00 h." } },
     { "@type": "Question", "name": "¿Atienden fuera de horario?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. La atención fuera del horario establecido tiene costo extra y requiere previa cita vía telefónica." } },
     { "@type": "Question", "name": "¿Cuánto cuesta el certificado médico?", "acceptedAnswer": { "@type": "Answer", "text": "El certificado médico, escolar o laboral, cuesta $70. Si lo combinas con grupo sanguíneo, el paquete cuesta $120." } },
     { "@type": "Question", "name": "¿En cuánto tiempo sale el grupo sanguíneo?", "acceptedAnswer": { "@type": "Answer", "text": "Los resultados del grupo sanguíneo están en 15 minutos y el servicio cuesta $70." } },
@@ -74,7 +77,7 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
         <circle cx="80" cy="80" r="74" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"/>
         <circle id="cargArco" cx="80" cy="80" r="74" fill="none" stroke="#F1D064" stroke-width="4" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 80 80)"/>
       </svg>
-      <div class="carg-lampara"><img src="assets/lampara.png" alt="" width="1000" height="657"></div>
+      <div class="carg-lampara"><img src="assets/logo.png" alt="" width="600" height="600"></div>
       <i class="brasa" style="--x:6px;--d:0s"></i><i class="brasa" style="--x:-8px;--d:.5s"></i><i class="brasa" style="--x:14px;--d:1s"></i><i class="brasa" style="--x:-2px;--d:1.4s"></i>
     </div>
     <p class="carg-txt">ENCENDIENDO LA LÁMPARA… <b id="cargPct">0 %</b></p>
@@ -137,17 +140,17 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
         <div class="disco">
           <span class="disco-aro"></span>
           <span class="disco-brillo"></span>
-          <div class="disco-lamp"><img src="assets/lampara.png" alt="" width="1000" height="657"><i id="llama" class="llama-ancla"></i></div>
+          <div class="disco-lamp"><img src="assets/logo.png" alt="" width="600" height="600"><i id="llama" class="llama-ancla"></i></div>
         </div>
       </div>
-      <div class="flota f1">Sáb y Dom · 10:00–19:00 h</div>
+      <div class="flota f1">Sáb · 08:00–20:00 h<br>Dom · 10:00–19:00 h</div>
       <div class="flota f2">Lun–Vie · previa cita</div>
       <div class="flota f3">Grupo sanguíneo · 15 min</div>
     </div>
 
     <div class="hero-texto" id="heroTexto">
       <h1 id="h1" class="h1">
-        <span class="etiqueta">Consultorio de Enfermería · Ixtlahuaca, Edo. Méx.</span>
+        <span class="etiqueta">Consultorio de Enfermería · Guadalupe Cachi, Ixtlahuaca, Edo. Méx.</span>
         <span class="lin"><span class="w" style="--i:0"><span>Cuidamos</span></span> <span class="w" style="--i:1"><span>lo</span></span> <span class="w" style="--i:2"><span>que</span></span></span>
         <span class="lin"><span class="w oro" style="--i:3"><span>más</span></span> <span class="w oro" style="--i:4"><span>amas.</span></span></span>
       </h1>
@@ -169,8 +172,8 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
 
   <div class="cinta" aria-hidden="true">
     <div class="cinta-pista">
-      <span>CURACIÓN DE HERIDAS ✚ SUTURAS ✚ INYECCIONES ✚ SUERO IV ✚ PRESIÓN ARTERIAL ✚ GLUCOSA ✚ SONDAS ✚ UÑA ENTERRADA ✚ CERTIFICADO MÉDICO ✚ GRUPO SANGUÍNEO ✚ CUIDADOS EN CASA ✚&nbsp;</span>
-      <span>CURACIÓN DE HERIDAS ✚ SUTURAS ✚ INYECCIONES ✚ SUERO IV ✚ PRESIÓN ARTERIAL ✚ GLUCOSA ✚ SONDAS ✚ UÑA ENTERRADA ✚ CERTIFICADO MÉDICO ✚ GRUPO SANGUÍNEO ✚ CUIDADOS EN CASA ✚&nbsp;</span>
+      <span>CURACIÓN DE HERIDAS ✚ SUTURAS ✚ INYECCIONES ✚ SUERO IV ✚ PRESIÓN ARTERIAL ✚ GLUCOSA ✚ SONDAS ✚ UÑA ENTERRADA ✚ CERTIFICADO MÉDICO ✚ GRUPO SANGUÍNEO ✚ CUIDADOS EN CASA ✚ FARMACIA ✚&nbsp;</span>
+      <span>CURACIÓN DE HERIDAS ✚ SUTURAS ✚ INYECCIONES ✚ SUERO IV ✚ PRESIÓN ARTERIAL ✚ GLUCOSA ✚ SONDAS ✚ UÑA ENTERRADA ✚ CERTIFICADO MÉDICO ✚ GRUPO SANGUÍNEO ✚ CUIDADOS EN CASA ✚ FARMACIA ✚&nbsp;</span>
     </div>
   </div>
 </section>
@@ -181,10 +184,10 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
     <div class="sol" aria-hidden="true"></div>
     <div class="mani-cont">
       <span class="etiqueta etiq-claro">NUESTRA FORMA DE CUIDAR</span>
-      <p class="mani-txt" id="maniTxt">Detrás de cada paciente hay una familia esperando que todo salga bien. Por eso, en cada curación, cada inyección y cada suero, ponemos las <em class="sub-m">manos</em> —y el <em class="sub-m">corazón</em>— como si fueran de los nuestros.</p>
+      <p class="mani-txt" id="maniTxt">Somos un consultorio privado de Enfermería dedicado a ofrecer atención clínica especializada, integral y con estricto apego a los estándares de calidad y seguridad del paciente. Nuestro equipo está conformado por profesionales de la salud altamente capacitados y certificados, comprometidos con brindar un servicio ético, oportuno y humano.</p>
       <div class="mani-fin" id="maniFin">
         <img class="mini-lamp" src="assets/lampara.png" alt="" width="1000" height="657" loading="lazy">
-        <p class="frase">cuidamos lo que más amas</p>
+        <p class="frase">“Cuidamos lo que más amas”</p>
       </div>
     </div>
   </div>
@@ -209,7 +212,7 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
           </div>
           <div class="card-body">
             <span class="num" aria-hidden="true">01</span>
-            <h3>Heridas y curaciones</h3>
+            <h3>Manejo de heridas y curaciones</h3>
             <p>Curación y manejo de heridas con técnica limpia y mucha paciencia: pie diabético, heridas infectadas y quirúrgicas. También sutura, retiro de puntos y extracción de uña enterrada.</p>
             <ul class="chips"><li>Pie diabético</li><li>Heridas infectadas</li><li>Heridas quirúrgicas</li><li>Sutura de heridas</li><li>Retiro de puntos</li><li>Uña enterrada</li></ul>
             <a class="btn btn-azul" href="#contacto" data-wa="Hola, me interesa: curación y manejo de heridas.">Quiero que revisen mi herida</a>
@@ -258,14 +261,28 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
           </div>
           <div class="card-body">
             <span class="num" aria-hidden="true">04</span>
-            <h3>Sondas e implantes</h3>
-            <p>Colocación y retiro de sondas (instalación y retiro de sonda urinaria) y retiro de implante subdérmico, con trato discreto y respetuoso.</p>
-            <a class="btn btn-azul" href="#contacto" data-wa="Hola, me interesa: colocación o retiro de sonda / retiro de implante subdérmico.">Agendar este procedimiento</a>
+            <h3>Instalación y retiro de sondas</h3>
+            <p>Colocación y retiro de sondas (instalación y retiro de sonda urinaria), con trato discreto y respetuoso.</p>
+            <a class="btn btn-azul" href="#contacto" data-wa="Hola, me interesa: instalación y retiro de sondas.">Agendar este procedimiento</a>
           </div>
         </div>
       </article>
 
-      <article class="card c-hielo" style="--n:4">
+      <article class="card c-noche" style="--n:4">
+        <div class="card-in rv">
+          <div class="card-media m-cartel">
+            <div class="marco-incl"><img src="assets/img/011-whatsapp-image-20261211-190628.jpg" alt="Cartel de retiro de implante subdérmico del Consultorio de Enfermería" loading="lazy"><span class="reflejo"></span></div>
+          </div>
+          <div class="card-body">
+            <span class="num" aria-hidden="true">05</span>
+            <h3>Retiro de implante subdérmico</h3>
+            <p>Retiramos tu implante subdérmico con trato discreto y respetuoso.</p>
+            <a class="btn btn-oro" href="#contacto" data-wa="Hola, me interesa: retiro de implante subdérmico.">Agendar este procedimiento</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card c-hielo" style="--n:5">
         <div class="card-in rv">
           <div class="card-media m-casa">
             <svg viewBox="0 0 320 280" role="img" aria-label="Ilustración de una casa con una lámpara y un corazón con latido">
@@ -278,7 +295,7 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
             </svg>
           </div>
           <div class="card-body">
-            <span class="num" aria-hidden="true">05</span>
+            <span class="num" aria-hidden="true">06</span>
             <h3>Cuidado en casa</h3>
             <p>Cuidados de pacientes en casa: acompañamiento profesional para quien se recupera en su hogar y tranquilidad para toda la familia. Pregunta por disponibilidad.</p>
             <a class="btn btn-azul" href="#contacto" data-wa="Hola, me interesa: cuidados de pacientes en casa. ¿Tienen disponibilidad?">Quiero cuidados en casa</a>
@@ -286,17 +303,31 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
         </div>
       </article>
 
-      <article class="card c-oro" style="--n:5">
+      <article class="card c-menta" style="--n:6">
+        <div class="card-in rv">
+          <div class="card-media m-farmacia">
+            <div class="marco-incl"><img src="assets/img/farma-nursing.png" alt="Logo de Farma Nursing, la farmacia del Consultorio de Enfermería" width="800" height="512" loading="lazy"><span class="reflejo"></span></div>
+          </div>
+          <div class="card-body">
+            <span class="num" aria-hidden="true">07</span>
+            <h3>Farmacia</h3>
+            <p>Farma Nursing, nuestra farmacia. Pregunta por la disponibilidad de tu medicamento y te respondemos por WhatsApp.</p>
+            <a class="btn btn-azul" href="#contacto" data-wa="Hola, me interesa: Farmacia (Farma Nursing). ¿Tienen disponible un medicamento?">Consultar en la farmacia</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card c-oro" style="--n:7">
         <div class="card-in rv">
           <div class="card-media m-anillo" aria-hidden="true">
             <div class="escena3d">
               <div class="anillo3d">
-                <span style="--i:0">Heridas</span><span style="--i:1">Suturas</span><span style="--i:2">Inyecciones</span><span style="--i:3">Suero IV</span><span style="--i:4">Presión</span><span style="--i:5">Glucosa</span><span style="--i:6">Peso y talla</span><span style="--i:7">Uña enterrada</span><span style="--i:8">Sondas</span><span style="--i:9">Implante</span><span style="--i:10">Certificado</span><span style="--i:11">Cuidados en casa</span>
+                <span style="--i:0">Heridas</span><span style="--i:1">Suturas</span><span style="--i:2">Inyecciones</span><span style="--i:3">Suero IV</span><span style="--i:4">Presión</span><span style="--i:5">Glucosa</span><span style="--i:6">Peso y talla</span><span style="--i:7">Uña enterrada</span><span style="--i:8">Sondas</span><span style="--i:9">Implante</span><span style="--i:10">Certificado</span><span style="--i:11">Cuidados en casa</span><span style="--i:12">Farmacia</span>
               </div>
             </div>
           </div>
           <div class="card-body">
-            <span class="num" aria-hidden="true">06</span>
+            <span class="num" aria-hidden="true">08</span>
             <h3>Y mucho más</h3>
             <p>¿No ves lo que buscas? Cuéntanos qué necesitas; muy probablemente podemos ayudarte.</p>
             <a class="btn btn-azul" href="#contacto" data-wa="Hola, quisiera preguntar si ofrecen este servicio: ">Pregúntanos lo que necesitas</a>
@@ -450,7 +481,7 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
         <h2 id="h-proc">Tu cita en 4 pasos.</h2>
         <div class="proc-anillo" aria-hidden="true">
           <svg viewBox="0 0 160 160"><circle cx="80" cy="80" r="72" fill="none" stroke="#C9D8EE" stroke-width="6"/><circle id="procArco" cx="80" cy="80" r="72" fill="none" stroke="#C9A00C" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 80 80)"/></svg>
-          <div class="proc-lamp" id="procLamp"><img src="assets/lampara.png" alt="" loading="lazy"></div>
+          <div class="proc-lamp" id="procLamp"><img src="assets/logo.png" alt="" width="600" height="600" loading="lazy"></div>
           <b id="procPct">0 %</b>
         </div>
         <a class="btn btn-oro" href="#contacto" data-wa="Hola, estoy listo, quiero mi cita en el Consultorio de Enfermería.">Estoy listo, quiero mi cita</a>
@@ -459,7 +490,7 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
     <ol class="pasos" id="pasos">
       <li class="paso rv"><span class="nodo"></span><b class="paso-n">01</b><h3>Elige cómo agendar</h3><p>Escríbenos por WhatsApp, llámanos o reserva en línea. Entre semana atendemos con cita previa.</p></li>
       <li class="paso rv"><span class="nodo"></span><b class="paso-n">02</b><h3>Cuéntanos qué necesitas</h3><p>Curación, inyección, suero, certificado… dinos el motivo y el horario que prefieres.</p></li>
-      <li class="paso rv"><span class="nodo"></span><b class="paso-n">03</b><h3>Confirmamos tu hora</h3><p>Te confirmamos fecha y horario. Sábados y domingos, de 10:00 a 19:00 h.</p></li>
+      <li class="paso rv"><span class="nodo"></span><b class="paso-n">03</b><h3>Confirmamos tu hora</h3><p>Te confirmamos fecha y horario. Sábados de 8:00 a 20:00 h y domingos de 10:00 a 19:00 h.</p></li>
       <li class="paso rv"><span class="nodo"></span><b class="paso-n">04</b><h3>Te atendemos con calidez</h3><p>Llegas a Guadalupe Cachi, Ixtlahuaca, y nuestras manos hacen el resto.</p></li>
     </ol>
     <div class="linea-proc" aria-hidden="true"><i id="lineaFill"></i></div>
@@ -532,15 +563,24 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
       <li class="dia sem"><b>M</b><span>Previa cita</span></li>
       <li class="dia sem"><b>J</b><span>Previa cita</span></li>
       <li class="dia sem"><b>V</b><span>Previa cita</span></li>
-      <li class="dia fin"><b>S</b><span>10:00 – 19:00</span></li>
+      <li class="dia fin"><b>S</b><span>08:00 – 20:00</span></li>
       <li class="dia fin"><b>D</b><span>10:00 – 19:00</span></li>
     </ul>
     <div class="reloj rv" id="reloj">
       <p class="reloj-tit">Línea de 24 horas · hora de México</p>
-      <div class="reloj-barra">
-        <span class="tramo"><em>10:00 – 19:00 h</em></span>
-        <span class="aguja" id="aguja" hidden></span>
-        <span class="reloj-prev">Previa cita</span>
+      <div class="reloj-fila" data-dow="6">
+        <span class="reloj-dia">Sáb</span>
+        <div class="reloj-barra">
+          <span class="tramo tramo-sab"><em>08:00 – 20:00 h</em></span>
+          <span class="aguja" hidden></span>
+        </div>
+      </div>
+      <div class="reloj-fila" data-dow="0">
+        <span class="reloj-dia">Dom</span>
+        <div class="reloj-barra">
+          <span class="tramo"><em>10:00 – 19:00 h</em></span>
+          <span class="aguja" hidden></span>
+        </div>
       </div>
       <div class="reloj-marcas" aria-hidden="true"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>
     </div>
@@ -562,7 +602,7 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
       </p>
       <div class="ubi-btns">
         <a class="btn btn-oro" href="#contacto" data-wa="Hola, ¿me pueden compartir la ubicación exacta del consultorio?">Pídenos la ubicación exacta</a>
-        <a class="btn btn-fantasma-claro" href="https://www.google.com/maps/search/?api=1&amp;query=Guadalupe+Cachi+Ixtlahuaca+Estado+de+Mexico" target="_blank" rel="noopener">Ver Guadalupe Cachi en Maps</a>
+        <a class="btn btn-fantasma-claro" href="https://maps.app.goo.gl/vmNpkbBKF2KBiAeZ7" target="_blank" rel="noopener">Ver Guadalupe Cachi en Maps</a>
       </div>
     </div>
     <div class="radar-esc rv" aria-hidden="true">
@@ -585,7 +625,7 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
       <h2 id="h-faq">Lo que todos nos preguntan.</h2>
     </header>
     <div class="faq-lista">
-      <details class="rv"><summary>¿Necesito cita?<i aria-hidden="true"></i></summary><div class="resp"><div><p>De lunes a viernes atendemos con previa cita. Sábados y domingos atendemos de 10:00 a 19:00 h.</p></div></div></details>
+      <details class="rv"><summary>¿Necesito cita?<i aria-hidden="true"></i></summary><div class="resp"><div><p>De lunes a viernes atendemos con previa cita. Los sábados atendemos de 8:00 a 20:00 h y los domingos de 10:00 a 19:00 h.</p></div></div></details>
       <details class="rv"><summary>¿Atienden fuera de horario?<i aria-hidden="true"></i></summary><div class="resp"><div><p>Sí. La atención fuera del horario establecido tiene costo extra y requiere previa cita vía telefónica.</p></div></div></details>
       <details class="rv"><summary>¿Cuánto cuesta el certificado médico?<i aria-hidden="true"></i></summary><div class="resp"><div><p>El certificado médico, escolar o laboral, cuesta $70. Si lo combinas con grupo sanguíneo, el paquete cuesta $120.</p></div></div></details>
       <details class="rv"><summary>¿En cuánto tiempo sale el grupo sanguíneo?<i aria-hidden="true"></i></summary><div class="resp"><div><p>Los resultados están en 15 minutos y el servicio cuesta $70.</p></div></div></details>
@@ -602,7 +642,7 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
   <canvas id="brasas2" aria-hidden="true"></canvas>
   <div class="contenedor cont-grid">
     <div class="cont-lamp" id="contLamp" aria-hidden="true">
-      <div class="cont-disco"><div class="cont-glow" id="contGlow"></div><img src="assets/lampara.png" alt="" loading="lazy"><i id="llama2" class="llama-ancla"></i></div>
+      <div class="cont-disco"><div class="cont-glow" id="contGlow"></div><img src="assets/logo.png" alt="" width="600" height="600" loading="lazy"><i id="llama2" class="llama-ancla"></i></div>
     </div>
     <div class="cont-form-col">
       <span class="etiqueta etiq-oro rv">CONTACTO</span>
@@ -620,11 +660,13 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
             <option>Suero intravenoso o vitaminado</option>
             <option>Presión arterial / glucosa</option>
             <option>Uña enterrada</option>
-            <option>Sonda o retiro de implante</option>
+            <option>Instalación y retiro de sondas</option>
+            <option>Retiro de implante subdérmico</option>
             <option>Grupo sanguíneo</option>
             <option>Certificado médico</option>
             <option>Paquete certificado + grupo sanguíneo</option>
             <option>Cuidados en casa</option>
+            <option>Farmacia</option>
             <option>Otro</option>
           </select>
         </label>
@@ -646,7 +688,7 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
       <ul class="cont-datos rv">
         <li><a href="tel:+527224264666">722 426 4666</a></li>
         <li><a href="tel:+527224437323">722 443 7323</a></li>
-        <li>Facebook: Consultorio De Enfermería</li>
+        <li><a href="https://www.facebook.com/share/1ChM2zSK1o/" target="_blank" rel="noopener noreferrer"><svg class="ico-fb" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.400 22v-8.200h2.800l.5-3.400h-3.300V8.300c0-.9.4-1.700 1.800-1.700h1.600V3.600c-.3 0-1.300-.2-2.500-.2-2.500 0-4.200 1.500-4.200 4.200v2.800H7.300v3.400h2.800V22z"/></svg>Facebook: Consultorio De Enfermería</a></li>
       </ul>
     </div>
   </div>
@@ -666,8 +708,9 @@ setTimeout(function(){document.documentElement.classList.add('forzar')},6500);
       <a href="#servicios">Servicios</a><a href="#precios">Precios</a><a href="#citas">Citas en línea</a><a href="#horarios">Horarios</a><a href="#ubicacion">Ubicación</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a>
     </nav>
     <div class="pie-info">
-      <p><b>Horarios</b><br>Lun–Vie: previa cita<br>Sáb y Dom: 10:00 a 19:00 h</p>
+      <p><b>Horarios</b><br>Lun–Vie: previa cita<br>Sáb: 8:00 a 20:00 h<br>Dom: 10:00 a 19:00 h</p>
       <p><b>Dirección</b><br>Guadalupe Cachi, Ixtlahuaca,<br>Estado de México</p>
+      <p><b>Redes sociales</b><br><a href="https://www.facebook.com/share/1ChM2zSK1o/" target="_blank" rel="noopener noreferrer"><svg class="ico-fb" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.400 22v-8.200h2.800l.5-3.400h-3.300V8.300c0-.9.4-1.700 1.800-1.700h1.600V3.600c-.3 0-1.300-.2-2.500-.2-2.500 0-4.200 1.500-4.200 4.200v2.800H7.300v3.400h2.800V22z"/></svg>Facebook · Consultorio De Enfermería</a></p>
     </div>
   </div>
   <p class="pie-aviso">Consulta a tu médico. Precios y servicios sujetos a disponibilidad.</p>

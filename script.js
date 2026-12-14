@@ -49,19 +49,22 @@ const TEL2 = "7224437323";
     }
   }
   function estadoVivo() {
-    const t = ahoraMX(), fin = t.dow === 0 || t.dow === 6;
+    const t = ahoraMX();
+    /* Sábado 8:00–20:00 · domingo 10:00–19:00 · entre semana, con cita previa */
+    const hor = t.dow === 6 ? { ini: 480, fin: 1200, cierra: "8:00 pm" } : t.dow === 0 ? { ini: 600, fin: 1140, cierra: "7:00 pm" } : null;
     const p = $("#estado"), txt = $("#estadoTxt");
     if (p && txt) {
       p.classList.remove("abierto", "cita");
-      if (fin && t.min >= 600 && t.min < 1140) { p.classList.add("abierto"); txt.textContent = "Abierto ahora · hasta las 7:00 pm"; }
-      else if (!fin) { p.classList.add("cita"); txt.textContent = "Hoy atendemos con cita previa"; }
+      if (hor && t.min >= hor.ini && t.min < hor.fin) { p.classList.add("abierto"); txt.textContent = "Abierto ahora · hasta las " + hor.cierra; }
+      else if (!hor) { p.classList.add("cita"); txt.textContent = "Hoy atendemos con cita previa"; }
       else txt.textContent = "Fuera de horario · agenda tu cita";
     }
-    const ag = $("#aguja"), rel = $("#reloj");
-    if (ag && rel) {
-      if (fin) { ag.hidden = false; ag.style.left = (t.min / 1440 * 100) + "%"; rel.classList.remove("entre"); }
-      else { ag.hidden = true; rel.classList.add("entre"); }
-    }
+    $$("#reloj .reloj-fila").forEach((fila) => {
+      const ag = $(".aguja", fila), hoyEs = Number(fila.dataset.dow) === t.dow;
+      if (!ag) return;
+      ag.hidden = !hoyEs;
+      if (hoyEs) ag.style.left = (t.min / 1440 * 100) + "%";
+    });
     const dm = { 1: 0, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5, 0: 6 };
     const lis = $$("#dias .dia"); lis.forEach((l, i) => l.classList.toggle("hoy", i === dm[t.dow]));
   }
@@ -307,7 +310,7 @@ const TEL2 = "7224437323";
         const t = clamp((p - 0.27) / 0.1, 0, 1);
         const col = "rgb(" + Math.round(255 + (11 - 255) * t) + "," + Math.round(255 + (27 - 255) * t) + "," + Math.round(255 + (58 - 255) * t) + ")";
         if (maniCont) maniCont.style.color = col;
-        mani.classList.toggle("dia", p > 0.32);
+        mani.classList.toggle("mani-dia", p > 0.32);
         subs.forEach((s) => s.style.setProperty("--u", p > 0.82 ? 1 : 0));
         if (maniFin) maniFin.classList.toggle("on", p > 0.9);
       } else if (mani && reducido) {
